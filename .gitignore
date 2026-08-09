@@ -1,0 +1,158 @@
+# ==========================================
+# FLOW THROUGH - ROOT GITIGNORE
+# ==========================================
+
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# -------------------------
+# Environment / Secrets
+# -------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# Backend generated files
+# -------------------------
+Backend/uploads/
+Backend/output/
+Backend/outputs/
+Backend/cache/
+Backend/temp/
+Backend/tmp/
+
+# Generated ML profiles
+*.pkl
+*.pickle
+
+# Logs
+*.log
+logs/
+
+# -------------------------
+# ML / AI Models
+# -------------------------
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.h5
+*.keras
+*.ckpt
+models/
+
+# -------------------------
+# Video / Audio / Media
+# -------------------------
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+
+*.wav
+*.mp3
+*.aac
+*.flac
+*.ogg
+
+# Images generated during processing
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+
+# -------------------------
+# Frontend
+# -------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Frontend environment files
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# -------------------------
+# Node
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# -------------------------
+# IDE / Editors
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# VS Code local settings
+.history/
+
+# -------------------------
+# OS
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# Build / Temporary
+# -------------------------
+dist/
+build/
+*.tmp
+*.temp
+*.bak
+
+# -------------------------
+# Antigravity / AI IDE
+# -------------------------
+.antigravity/
+.gemini/
+
+# -------------------------
+# Jupyter
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# Test artifacts
+# -------------------------
+test-output/
+test-results/
+coverage/
+
+# -------------------------
+# Local diagnostic files
+# -------------------------
+diagnostics/
+debug/
+
+
+.venv
